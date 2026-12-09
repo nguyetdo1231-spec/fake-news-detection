@@ -1,0 +1,28 @@
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Trained model artifacts (generated locally)
+*.pkl
+*.joblib
+
+# Uncompressed raw CSV datasets (>50 MB); compressed data/*.zip files are tracked
+data/*.csv
+!data/*.zip
+Fake.csv
+True.csv
+
+# OS generated files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
